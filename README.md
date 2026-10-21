@@ -1,22 +1,7 @@
-# 🛰️ Projeto Satélite
+# projeto-satelite
 
-Projeto conceitual para gerenciamento de equipamentos de um satélite.
+Esse aqui foi mais uma ideia conceitual de satélite.
 
-## 📦 Equipamentos monitorados
-Este projeto lista os componentes essenciais para a missão:
+Por enquanto tá só o arquivo equipamentos.txt onde listei o que um satélite precisa pra funcionar - câmera, painéis solares, antena e combustível.
 
-- 📷 Câmeras de alta resolução
-- ☀️ Painéis Solares (alimentação)
-- 📡 Antena de comunicação
-- ⛽ Combustível Extra para manobras
-
-## 🛠️ Tecnologias
-- Lógica de sistemas embarcados
-- Controle de inventário em .txt
-- Base para futuro monitoramento com ESP32 / IoT
-
-## 🚀 Próximos passos
-- Criar dashboard de status dos equipamentos
-- Conectar com sensores reais via API
-
-Desenvolvido por Julia Plauchkov Martins - SENAI
+É o começo do projeto, a ideia é evoluir depois pra parte de telemetria com ESP32.
